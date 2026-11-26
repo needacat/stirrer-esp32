@@ -1,0 +1,18 @@
+# 构建产物
+build/
+*.bin
+*.elf
+*.map
+*.hex
+*.a
+*.o
+.vscode/
+.idea/
+Thumbs.db
+desktop.ini
+__pycache__/
+*.pyc
+# 大件与本地私货
+*.step
+*.stl
+node_modules/
