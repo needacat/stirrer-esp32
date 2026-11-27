@@ -1,0 +1,11 @@
+# 统一换行：仓库内一律 LF，导出给 Excel 的 CSV 保持 CRLF
+* text=auto
+*.md   text eol=lf
+*.c    text eol=lf
+*.h    text eol=lf
+*.cpp  text eol=lf
+*.ino  text eol=lf
+*.py   text eol=lf
+*.csv  text eol=crlf
+*.jpg  binary
+*.png  binary
